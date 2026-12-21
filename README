@@ -1,0 +1,10 @@
+# langgraph
+used one of FreeCodeCamp's course on LangGraph to get a overview of the library, and then used the documentation to build a agent.
+
+## Order
+> #### FreeCodeCamp Course
+ - type_annotations.py
+ - elements.md
+ - hello_world.py
+  
+> #### LangGraph Documentation
