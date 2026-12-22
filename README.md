@@ -8,5 +8,5 @@ used one of FreeCodeCamp's course on LangGraph to get a overview of the library,
  - hello_world.py
  - multiple_inputs.py
  - sequential_graph.py
-  
+ - conditional_graph.py
 > #### LangGraph Documentation
