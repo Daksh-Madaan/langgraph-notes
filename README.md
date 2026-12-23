@@ -13,4 +13,5 @@ used one of FreeCodeCamp's course on LangGraph to get a overview of the library,
  - hello_world_AI.py
  - memory_bot.py
  - react_agent.py
+ - drafter.py
 > #### LangGraph Documentation

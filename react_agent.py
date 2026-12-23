@@ -6,8 +6,6 @@ from langchain.chat_models import init_chat_model
 from langchain_core.messages import BaseMessage, HumanMessage, ToolMessage, SystemMessage, AIMessage
 from langchain.tools import tool
 from dotenv import load_dotenv
-from sqlalchemy import Text, create_engine, select
-from sqlalchemy.orm import Mapped, Session, DeclarativeBase, mapped_column
 
 load_dotenv()
 
