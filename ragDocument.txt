@@ -1,0 +1,54 @@
+# Nimbus Notes Help Center (fictional sample data)
+
+## Accounts
+
+### How do I create a Nimbus Notes account?
+To create a Nimbus Notes account, open the app or go to nimbusnotes.example.com, select "Sign up", and enter your email and a password of at least 10 characters. You must verify your email within 24 hours, or the sign-up link expires and you need to register again.
+
+### How do I reset my Nimbus Notes password?
+Select "Forgot password" on the sign-in screen and enter your account email. The reset link is valid for 30 minutes and can be used once. If the email does not arrive within 5 minutes, check your spam folder before requesting another.
+
+### How do I change the email on my account?
+Go to Settings > Account > Email, enter the new address, and confirm it from the verification message. Your old email keeps working until the new one is verified.
+
+### How do I delete my account?
+Go to Settings > Account > Delete account. Deletion has a 14-day grace period during which signing in cancels it. After 14 days, all notes and attachments are permanently removed and cannot be recovered.
+
+## Plans and billing
+
+### What plans does Nimbus Notes offer?
+Nimbus Notes has two plans. The Free plan costs nothing and includes 1 GB of storage and sync on 2 devices. The Plus plan costs ₹199 per month or ₹1,999 per year and includes 50 GB of storage and sync on unlimited devices.
+
+### How do I cancel my Plus subscription?
+Go to Settings > Billing > Cancel plan. Plus features stay active until the end of the period you have paid for, then the account moves to the Free plan. No notes are deleted when you downgrade.
+
+### Can I get a refund for Nimbus Notes Plus?
+Yearly Plus payments can be refunded in full if requested within 7 days of the charge. Monthly Plus payments are not refundable. Request a refund by emailing billing@nimbusnotes.example.com from your account email.
+
+### What happens if I go over my storage limit?
+If your account exceeds its storage limit, syncing pauses for new and edited notes. Existing notes stay readable and can be exported. Syncing resumes once you free up space or upgrade to Plus.
+
+## Notes and sync
+
+### Does Nimbus Notes work offline?
+Yes. The mobile and desktop apps let you create and edit notes offline, and changes sync when you reconnect. The web version needs an internet connection.
+
+### Why are my notes not syncing?
+Check these in order: your internet connection, whether you are signed in to the same account on both devices, whether your storage is full, and whether the Free plan's 2-device limit has been reached. Then select Settings > Sync > Sync now.
+
+### How do I recover a deleted note?
+Deleted notes stay in Trash for 30 days. Open Trash, select the note, and choose "Restore". Notes removed from Trash, or older than 30 days there, cannot be recovered.
+
+### What file formats can I export notes to?
+You can export a single note as PDF, Markdown, or plain text. You can export all notes at once as a ZIP of Markdown files from Settings > Data > Export. Export is available on both Free and Plus.
+
+### What is the maximum attachment size?
+Each attachment can be up to 25 MB on the Free plan and 200 MB on the Plus plan.
+
+## Privacy and support
+
+### Are my notes encrypted?
+Notes are encrypted in transit and at rest. Nimbus Notes does not offer end-to-end encryption.
+
+### How do I contact Nimbus Notes support?
+Email support@nimbusnotes.example.com. Free users get a reply within 3 business days and Plus users within 1 business day. There is no phone support.
